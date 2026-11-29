@@ -22,6 +22,10 @@ body {
 p{
     /* line-height: 1.25; */
     margin: 1em 0;
+    font-variation-settings:
+        "wdth" 100,
+        "GRAD" 50,
+        "opsz" 7;
 }
 li {
     /* letter-spacing: 1px; */

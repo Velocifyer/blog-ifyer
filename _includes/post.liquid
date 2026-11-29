@@ -27,12 +27,9 @@ has-date: false
 		<style> /* Compatability with older browsers */
 			{% inlineCss"Assets/Styles/hacks.css" %}
 		</style>
-        <style> /* Extra CSS fancyness */
-			{%  inlineCss"Assets/Styles/josh-css-reset.css" %}
-		</style>
-		<style> /* Main stylesheet */
-			{% inlineCss "Assets/Styles/style3.css" %}
-		</style>
+        <style> /* Extra CSS fancyness */{%  inlineCss"Assets/Styles/josh-css-reset.css" %}</style>
+		<!-- Main stylesheet -->
+		<style>{% inlineCss "Assets/Styles/style3.css" %}</style>
 
 		<style> /* Code blocks */
 			{% inlineCss "node_modules/prismjs/themes/prism-okaidia.css" %}
@@ -123,7 +120,7 @@ has-date: false
                 One of the fonts used on this website is Google Sans Flex, which uses <a href="/node_modules/@fontsource-variable/google-sans-flex/LICENSE">this license</a>.<br/>
                 One of the fonts used on this website is Fira Code, which uses <a href="/node_modules/@fontsource-variable/fira-code/LICENSE">This license</a>.<br/>
 				<a href="https://github.com/KDE/breeze/tree/master/cursors/Breeze" class="non_colored">The cursor used in this website is from the breeze theme. See <span class="colored">this</span> for license details and commit history.</a><br/>
-                This website is available on <a href="https://codeberg.org/Velocifyer/Blog-ifyer">Codeberg</a>. Make an issue or merge request if it would be useful.<br/>
+                This blog is maintained on <a href="https://codefloe.com/Velocifyer/Blog-ifyer">CodeFloe</a>. Make an issue or merge request if it would be useful.<br/>
 				Please disable your ad or tracker blocker to allow our private analytics to run.<br/>
 				This website uses <a href="https://www.simpleanalytics.com/">Simple Analytics</a>. This means that we collect "anonymous usage data", including page views and browser versions.<br/>
 				<!-- This website uses a self hosted version of Umami Analytics. This means that we collect "anonymous usage data", including page views and browser versions.<br/> -->
@@ -149,9 +146,8 @@ has-date: false
         </footer>
 		<!-- Fonts -->
 		<!-- Google Sans Flex -->
-		<style>
-			{% inlineCss "node_modules/@fontsource-variable/google-sans-flex/wght.css" %}
-		</style>
+		<style>{% inlineCss "node_modules/@fontsource-variable/google-sans-flex/wght.css" %}</style>
+		<style>{% inlineCss "node_modules/@fontsource-variable/google-sans-flex/grad.css" %}</style>
 		<!-- TODO: Figure out how to only load the font face definitions on pages that use the fonts. -->
 		<!-- Fira Code -->
 		<style>
@@ -166,17 +162,11 @@ has-date: false
 			{% inlineCss "cursorlag/cursorlag.css" %}
 		</style>
 		<!-- Instant.page -->
-		<script type="module">
-			{% inlineJs "Assets/Scripts/Instant[.]page/5.2.0-instant.js" %}
-		</script>
+		<script type="module">{% inlineJs "Assets/Scripts/Instant[.]page/5.2.0-instant.js" %}</script>
 
 		<!-- Super legacy Google Sans Flex static fallback -->
 
-		<style>
-			{% inlineCss "Assets/Fonts/Google Sans Flex/400.css" %}
-		</style>
-		<style>
-			{% inlineCss "Assets/Fonts/Google Sans Flex/700.css" %}
-		</style>
+		<style>{% inlineCss "Assets/Fonts/Google Sans Flex/400.css" %}</style>
+		<style>{% inlineCss "Assets/Fonts/Google Sans Flex/700.css" %}</style>
     </body>
 </html>
