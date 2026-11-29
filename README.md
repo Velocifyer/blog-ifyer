@@ -2,4 +2,4 @@
 
 This is my blog. Accses it at <https://blog.velocifyer.com>.
 
-It is hosted on [Codeberg Pages](https://codeberg.page).
+It is hosted on Cloudflare Actions static assets.
