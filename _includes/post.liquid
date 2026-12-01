@@ -105,13 +105,18 @@ has-date: false
         </main>
 
         <footer>
-			<search>
-				<form method="get" action="https://www.mojeek.com/search">
-				<input size="30" name="q" placeholder="Search Blog-ifyer with Mojeek">  
-				<input type="hidden" name="site" value="blog.velocifyer.com">
-				<input type="submit" value="Search"> 
-			</form>
-			</search>
+            <!-- Search Bar -->
+            <script type="module" src="https://7e0fc372-3eee-4a65-bff2-39f0e8724129.search.ai.cloudflare.com/assets/v0.0.40/search-snippet.es.js"></script>
+            <search-bar-snippet
+              api-url="https://7e0fc372-3eee-4a65-bff2-39f0e8724129.search.ai.cloudflare.com"
+              placeholder="Search..."
+              max-render-results="60"
+              show-url="true"
+              show-date="true"
+              hide-thumbnails="true"
+              theme="dark">
+            </search-bar-snippet>
+            
             <small>
                 <a href="/Posts/feed.atom" data-no-instant>Atom Feed</a> <a href="/Posts/Feeds/feed.json" data-no-instant>JSON feed</a> <a href="/Posts/Feeds/rss.xml" data-no-instant>RSS feed (deprecated)</a> <br/>
                 <a href="/Blogroll.html">Blogroll </a><br/>

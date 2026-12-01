@@ -182,3 +182,9 @@ aside.toc {
 	float: right;
 	width: 14em;
 }
+
+/* Cloudflare search bar */
+search-bar-snippet {
+  --search-snippet-primary-color: #0ba1ff;
+  --search-snippet-primary-hover: #6969f7;
+}
