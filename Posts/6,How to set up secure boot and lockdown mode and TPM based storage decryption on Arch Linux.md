@@ -86,7 +86,7 @@ fallback_options="-S autodetect"
 0. Install the sbctl pacman package.
 1. Run `sudo sbctl create-keys`.
 2. Run `sudo mkinitcpio -P`.
-3. Run `sudo sbctl enroll-keys -f --yes-this-might-brick-my-machine`.
+3. Run `sudo sbctl enroll-keys -f --yolo`.
 4. Enable enforcement of secure boot in UEFI.
 5. Reboot.
 
