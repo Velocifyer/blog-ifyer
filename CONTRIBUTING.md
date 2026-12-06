@@ -1,0 +1,1 @@
+All changes should be made with absolute browser compatability in mind. We support the Wii Internet Browser, with the exception of fancy Unicode things and TLS. We also support iOS 7. Changes that do not support these and end up breaking it when a compatible way is possible will be rejected.
