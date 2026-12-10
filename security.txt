@@ -1,0 +1,17 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Contact: mailto:security@velocifyer.com
+Expires: 2027-06-09T23:59:59.000Z
+Encryption: https://blog.velocifyer.com/other-openpgp-certificate.asc
+Preferred-Languages: en
+Canonical: https://blog.velocifyer.com/security.txt
+
+-----BEGIN PGP SIGNATURE-----
+
+wr0EARYKAG8FgmsXY1EJEGNOv4dAx0i+RxQAAAAAAB4AIHNhbHRAbm90YXRpb25z
+LnNlcXVvaWEtcGdwLm9yZ0DslKHhRSoQ6pW9JcMMKfttz61yTOG6fPM2kSPWCGRn
+FiEEG6D8S4Dg8hsCaYzuY06/h0DHSL4AAIEQAP9dna6ad0+zMhKTRgI9hRh0Lp2L
+qM+uTkEF/0aG4NEUKAEA/VGlI7ehvphULdBfJaUVxE6eR6xHMyztu2YGgeIAtQk=
+=7Bas
+-----END PGP SIGNATURE-----

@@ -170,6 +170,7 @@ module.exports = async function(eleventyConfig) {
     eleventyConfig.addPassthroughCopy("Posts/Archives/**");
     eleventyConfig.addPassthroughCopy("_redirects");
     eleventyConfig.addPassthroughCopy("LICENSE");
+	eleventyConfig.addPassthroughCopy("security.txt");
     eleventyConfig.addFilter("dateTimes", function (dates) {
         return dates.map(date => {
             return `<time datetime="${date}">${date}</time>`;
