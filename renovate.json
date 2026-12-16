@@ -1,0 +1,24 @@
+{
+	"$schema": "https://docs.renovatebot.com/renovate-schema.json",
+	"schedule": ["after 08:00 and before 10:00 on saturday"],
+	"timezone": "America/New_York",
+	"minimumReleaseAge": "5 days",
+	"internalChecksFilter": "strict",
+	"fetchChangeLogs": "pr",
+	"automerge": false,
+	"automergeType": "pr",
+	"ignoreTests": false,
+	"prConcurrentLimit": 5,
+	"packageRules": [
+		{
+			"groupName": "Weekly dependency updates",
+			"matchUpdateTypes": ["minor", "patch", "digest", "pin"],
+			"automerge": false
+		}
+	],
+	"lockFileMaintenance": {
+		"enabled": true,
+		"automerge": false,
+		"schedule": ["after 08:00 and before 10:00 on saturday"]
+	}
+}
